@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Home — Network Monitor{% endblock %}
+
+{% block content %}
+<div class="page">
+  <div class="home-hero">
+    <div class="home-icon"><i class="fa-solid fa-network-wired"></i></div>
+    <h1>Network Monitoring System</h1>
+    <p>
+      A real-time network monitoring system that tracks data usage of a device.
+      It measures upload and download speeds and displays them through a
+      web-based dashboard.
+    </p>
+    <div class="features">
+      <div class="feat-pill"><i class="fa-solid fa-chart-line"></i> Real-time network traffic monitoring</div>
+      <div class="feat-pill"><i class="fa-solid fa-chart-area"></i> Live graphical representation</div>
+      <div class="feat-pill"><i class="fa-solid fa-display"></i> Simple and interactive interface</div>
+    </div>
+    <a href="/dashboard" class="btn-primary">Open Dashboard</a>
+  </div>
+</div>
+{% endblock %}
